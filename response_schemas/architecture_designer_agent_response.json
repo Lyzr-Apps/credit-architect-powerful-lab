@@ -1,0 +1,49 @@
+{
+  "agent_name": "Architecture Designer Agent",
+  "agent_id": "695f5e88566bcffb7aeb9b33",
+  "agent_purpose": "analyzer",
+  "description": "Analyzes problem requirements and designs optimal agent architecture with component estimates for the credit calculator",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "analysis": "string",
+      "findings": [
+        {
+          "title": "string",
+          "description": "string",
+          "severity": "string (low|medium|high)"
+        }
+      ],
+      "score": "number (optional, 0-100)",
+      "recommendations": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "analysis": "Comprehensive analysis of the provided data",
+      "findings": [
+        {
+          "title": "Key Finding 1",
+          "description": "Important observation",
+          "severity": "high"
+        }
+      ],
+      "score": 85,
+      "recommendations": [
+        "Consider optimizing X",
+        "Review Y for improvements"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Architecture Designer Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  }
+}
